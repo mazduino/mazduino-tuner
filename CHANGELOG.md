@@ -2,6 +2,26 @@
 
 Versions follow `major.minor.patch`; `-alpha.N` and `-beta.N` are test builds.
 
+## 0.1.0-alpha.3 — 2026-12-04
+
+Works until 2 January 2027 (macOS 3 January); the app tells you when a newer version is out.
+
+### New
+- 3D view for tables: press **3D** (or the D key) to see the table as a surface. Drag to turn
+  it; the selected cells and the live operating point are shown on it, and a click selects the
+  nearest cell. The editing keys keep working
+
+### Improved
+- Brighter table colours
+- Selected table cells get one thin outline instead of a thick frame on every cell
+- Cylinder shutoff: the countdown matches the ECU, which keeps one timer for every cut cylinder,
+  and the last firing cylinder cannot be cut
+
+### Fixed
+- Windows: on some PCs the firmware list and downloads failed with CERTIFICATE_VERIFY_FAILED
+  while the browser opened GitHub fine. The app now carries its own list of trusted root
+  certificates
+
 ## 0.1.0-alpha.2 — 2026-11-11
 
 Works until 11 December 2026; the app tells you when a newer version is out.
